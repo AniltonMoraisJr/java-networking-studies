@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "name": "Refresco do Chaves",
+    "description": "Suco de limão que parece de tamarindo e tem gosto de groselha.",
+    "category": "BEBIDAS",
+    "price": 2.99
+  },
+  {
+    "id": 2,
+    "name": "Sanduíche de Presunto do Chaves",
+    "description": "Sanduíche de presunto simples, mas feito com muito amor.",
+    "category": "PRATOS_PRINCIPAIS",
+    "price": 3.50,
+    "promotionalPrice": 2.99
+  },
+  {
+    "id": 5,
+    "name": "Torta de Frango da Dona Florinda",
+    "description": "Torta de frango com recheio cremoso e massa crocante.",
+    "category": "PRATOS_PRINCIPAIS",
+    "price": 12.99,
+    "promotionalPrice": 10.99
+  },
+  {
+    "id": 6,
+    "name": "Pipoca do Quico",
+    "description": "Balde de pipoca preparado com carinho pelo Quico.",
+    "category": "PRATOS_PRINCIPAIS",
+    "price": 4.99,
+    "promotionalPrice": 3.99
+  },
+  {
+    "id": 7,
+    "name": "Água de Jamaica",
+    "description": "Água aromatizada com hibisco e toque de açúcar.",
+    "category": "BEBIDAS",
+    "price": 2.50,
+    "promotionalPrice": 2.00
+  },
+  {
+    "id": 9,
+    "name": "Churros do Chaves",
+    "description": "Churros recheados com doce de leite, clássicos e irresistíveis.",
+    "category": "SOBREMESA",
+    "price": 4.99,
+    "promotionalPrice": 3.99
+  }
+]
